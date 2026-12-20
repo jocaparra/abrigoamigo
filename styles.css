@@ -49,7 +49,7 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 0.95rem 1.7rem; border-radius: 999px; border: 2px solid transparent;
-  font: 600 1rem/1 var(--body); text-decoration: none; cursor: pointer;
+  font: 600 1rem/1.25 var(--body); text-align: center; text-decoration: none; cursor: pointer;
   transition: background-color .2s, color .2s, border-color .2s;
 }
 .btn--sm { padding: 0.7rem 1.2rem; font-size: 0.95rem; }
@@ -166,13 +166,9 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
 .donate__intro { display: grid; gap: 1.25rem; }
 .donate__intro h2 { color: var(--white); }
 .donate__intro p { max-width: 42ch; color: var(--sky); }
-.donate__box { background: var(--mist); color: var(--deep); border-radius: 32px; padding: clamp(20px, 3.5vw, 40px); display: grid; gap: 20px; }
+.donate__box { background: var(--mist); color: var(--deep); border-radius: 32px; padding: clamp(20px, 3.5vw, 40px); display: grid; gap: 20px; justify-items: center; text-align: center; }
 .donate__title { font: 700 1.3rem/1.2 var(--display); }
-.tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.tier { display: grid; gap: 2px; height: 100%; padding: 16px 18px; border: 2px solid var(--sky); border-radius: 20px; background: var(--white); text-decoration: none; transition: border-color .15s, background-color .15s; }
-.tier:hover { border-color: var(--deep); background: var(--ice); }
-.tier__amount { font: 700 1.5rem/1.1 var(--display); }
-.tier__what { font-size: .92rem; color: var(--slate); line-height: 1.35; }
+.pix__qr { width: min(260px, 100%); height: auto; border-radius: 16px; }
 .donate__hint { font-size: .95rem; color: var(--slate); }
 
 /* Dívidas a quitar */
@@ -215,7 +211,7 @@ h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
   .nav__menu .btn { margin-top: 14px; }
 }
 @media (max-width: 560px) {
-  .steps__list, .tiers { grid-template-columns: 1fr; }
+  .steps__list { grid-template-columns: 1fr; }
   .footer__grid { grid-template-columns: 1fr; }
   .bar { height: 40px; }
 }

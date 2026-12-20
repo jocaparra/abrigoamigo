@@ -11,3 +11,15 @@ menu.addEventListener("click", (e) => {
     toggle.setAttribute("aria-expanded", "false");
   }
 });
+
+// Copiar o código PIX
+const pix = document.querySelector("[data-pix]");
+pix.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(pix.dataset.pix);
+    pix.textContent = "Código copiado!";
+  } catch {
+    prompt("Copie o código PIX:", pix.dataset.pix);
+  }
+  setTimeout(() => { pix.textContent = "Copiar código PIX"; }, 3000);
+});
